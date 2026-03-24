@@ -39,10 +39,10 @@ public class BookService {
         this.bookRepository.deleteById(id);
     }
 
-    public int count(){
+    public Map<String,Integer> count(){
         List<Book> list =this.bookRepository.findAll();
         Map<String, Integer> response = new HashMap<>();
         response.put("cantidadLibros", list.size());
-        return list.size();
+        return response;
     }
 }
