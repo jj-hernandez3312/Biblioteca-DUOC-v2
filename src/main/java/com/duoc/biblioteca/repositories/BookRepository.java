@@ -13,6 +13,11 @@ public class BookRepository {
 
     private List<Book> bookList = new ArrayList<>();
 
+    public BookRepository8(){
+
+    }
+
+
     public List<Book> findAll(){
         return this.bookList;
     }
