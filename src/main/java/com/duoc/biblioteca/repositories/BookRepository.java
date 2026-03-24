@@ -20,7 +20,16 @@ public class BookRepository {
                "Libro 1",
                 "springer",
                 1,
-                "Persona 5"
+                "persona 5"
+                )
+        );
+        this.bookList.add(new Book(2l,
+                        "abc",
+                        "libro 2",
+                        "Libro 2",
+                        "springer",
+                        1,
+                        "persona 3"
                 )
         );
 

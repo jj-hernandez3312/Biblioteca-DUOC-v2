@@ -56,7 +56,7 @@ public class BookService {
             bookDict.put("author", book.getAuthor());
             bookDict.put("editorial", book.getEditorial());
             response.add(bookDict);
-            bookDict.clear();
+            //bookDict.clear();
 
         }
         return response;
