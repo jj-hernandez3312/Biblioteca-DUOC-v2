@@ -5,7 +5,9 @@ import com.duoc.biblioteca.repositories.BookRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 
 @Service
 public class BookService {
@@ -37,4 +39,10 @@ public class BookService {
         this.bookRepository.deleteById(id);
     }
 
+    public int count(){
+        List<Book> list =this.bookRepository.findAll();
+        Map<String, Integer> response = new HashMap<>();
+        response.put("cantidadLibros", list.size());
+        return list.size();
+    }
 }

@@ -13,7 +13,16 @@ public class BookRepository {
 
     private List<Book> bookList = new ArrayList<>();
 
-    public BookRepository8(){
+    public BookRepository(){
+        this.bookList.add(new Book(1l,
+                "abc",
+           "libro 1",
+               "Libro 1",
+                "springer",
+                1,
+                "Persona 5"
+                )
+        );
 
     }
 
